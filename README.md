@@ -58,6 +58,13 @@
 
 <br>
 
+### 그 외 프로젝트
+
+- **금융 MSA** [[GitHub](https://github.com/do1026/fin-account-hub)] - _(2026.08)_ : 계좌 개설, 입출금, 이체를 관리하는 팀 프로젝트. Eureka, Config Server, Gateway를 맡고 Gateway에서 JWT 검증
+- **축제 정보 서비스** [[GitHub](https://github.com/GgaGGa0302/LG-CNS-AM-INSPIRE_5_BE)] - _(2026.07)_ : 찜하기 API 구현과 축제 상세 조회 개선
+
+<br>
+
 ## 🛠 기술 스택
 
 **Back-end**  
